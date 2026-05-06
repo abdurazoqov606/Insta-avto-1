@@ -1,0 +1,5 @@
+aiogram==3.4.1
+instagrapi==2.1.1
+asyncio==3.4.3
+requests==2.31.0
+Pillow==10.2.0
